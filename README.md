@@ -60,9 +60,27 @@
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=Hamza-Adeel&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Hamza-Adeel&theme=github_dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza-Adeel&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img
+    src="https://github-readme-stats-fast.vercel.app/api?username=muhammadbazeem&theme=github_dark&hide_border=true"
+    alt="GitHub Stats"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=muhammadbazeem&theme=github_dark&hide_border=true&layout=compact"
+    alt="Top Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats-fast.vercel.app/api/streak?username=muhammadbazeem&theme=github_dark&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
+
 
 ---
 
